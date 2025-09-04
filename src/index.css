@@ -1,0 +1,38 @@
+.logo-img {
+	background: #fff;
+	border-radius: 50%;
+	border: 2px solid #c2c8f7;
+	box-shadow: 0 2px 8px rgba(31, 38, 135, 0.10);
+	padding: 4px;
+	object-fit: contain;
+	width: 40px;
+	height: 40px;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+	font-family: 'Inter', sans-serif;
+	background-color: #f8fafc;
+}
+.gradient-bg {
+	background-color:#dee8ff;
+	background-image:
+		radial-gradient(at 88% 5%, hsla(216,100%,70%,0.2) 0px, transparent 50%),
+		radial-gradient(at 1% 79%, hsla(216,100%,70%,0.2) 0px, transparent 50%),
+		radial-gradient(at 50% 50%, hsla(216,100%,95%,1) 0px, transparent 50%);
+}
+.hero-glow {
+	filter: drop-shadow(0 0 30px rgba(79, 132, 255, 0.25));
+}
+.feature-card {
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.feature-card:hover {
+	transform: translateY(-8px);
+	box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+.font-inter {
+	font-family: 'Inter', sans-serif;
+}
