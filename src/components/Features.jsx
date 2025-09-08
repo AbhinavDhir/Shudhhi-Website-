@@ -37,8 +37,8 @@ export default function Features() {
             <div className="bg-blue-100 rounded-full h-16 w-16 flex items-center justify-center mx-auto mb-6">
               <svg className="h-8 w-8 text-blue-600" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
             </div>
-            <h3 className="text-xl font-semibold text-gray-900 mb-2">End-of-Life Guidance</h3>
-            <p className="text-gray-500">Best practice checklists for secure hardware disposal and recycling.</p>
+            <h3 className="text-xl font-semibold text-gray-900 mb-2">Simultaneous Wiping</h3>
+            <p className="text-gray-500">Performs data wiping on multiple drives at once, saving time and resources.</p>
           </div>
         </div>
       </div>
