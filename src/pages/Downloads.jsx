@@ -1,5 +1,5 @@
 import React from "react";
-import { FaWindows, FaApple, FaAndroid, FaLinux } from "react-icons/fa";
+import { FaWindows, FaApple, FaLinux } from "react-icons/fa";
 
 const Downloads = () => {
     const handleNotification = (platform) => () => {
