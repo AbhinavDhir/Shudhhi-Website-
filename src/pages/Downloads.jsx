@@ -2,6 +2,9 @@ import React from "react";
 import { FaWindows, FaApple, FaAndroid, FaLinux } from "react-icons/fa";
 
 const Downloads = () => {
+    const handleNotification = (platform) => () => {
+        alert(`Download for ${platform} has started. Stay tuned!`);
+    }
   return (
     <>
       <section className="text-center py-12 px-4">
@@ -17,7 +20,7 @@ const Downloads = () => {
           <br className="hidden sm:inline" /> permanently destroyed.
         </p>
         <button
-          aria-label="Download Snappy"
+          aria-label="Download Shudhhi"
           className="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-8 rounded-lg inline-flex items-center space-x-2 shadow-md transition duration-300 ease-in-out"
         >
           <FaWindows className="w-5 h-5" />
@@ -39,6 +42,7 @@ const Downloads = () => {
             </p>
           </div>
           <button
+            onClick={handleNotification("Windows")}
             aria-label="Download for Windows"
             className="border border-white text-white font-semibold py-3 px-6 rounded-lg inline-flex items-center space-x-2 hover:bg-white hover:text-blue-600 transition duration-300 ease-in-out"
           >
@@ -59,6 +63,7 @@ const Downloads = () => {
             </p>
           </div>
           <button
+            onClick={handleNotification("Mac")}
             aria-label="Download for Mac"
             className="bg-gray-800 text-white font-semibold py-3 px-6 rounded-lg inline-flex items-center space-x-2 hover:bg-gray-700 transition duration-300 ease-in-out"
           >
@@ -81,6 +86,7 @@ const Downloads = () => {
             </p>
           </div>
           <button
+            onClick={handleNotification("Linux")}
             aria-label="Download for Linux"
             className="bg-gray-800 text-white font-semibold py-3 px-6 rounded-lg inline-flex items-center space-x-2 hover:bg-gray-700 transition duration-300 ease-in-out"
           >
