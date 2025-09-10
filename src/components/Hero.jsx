@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router';
 export default function Hero() {
   return (
     <section className="gradient-bg">
@@ -13,12 +14,12 @@ export default function Hero() {
               Securely wipe drives beyond recovery with our industry-leading software, ensuring your sensitive data is permanently destroyed.
             </p>
             <div className="flex justify-center md:justify-start space-x-4">
-              <a href="#" className="bg-blue-600 text-white font-semibold px-8 py-3 rounded-lg hover:bg-blue-700 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+              <Link to="/downloads" className="bg-blue-600 text-white font-semibold px-8 py-3 rounded-lg hover:bg-blue-700 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1">
                 Download for Free
-              </a>
-              <a href="#" className="bg-white text-gray-700 font-semibold px-8 py-3 rounded-lg hover:bg-gray-100 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1 border border-gray-200">
+              </Link>
+              <Link to="/about" className="bg-white text-gray-700 font-semibold px-8 py-3 rounded-lg hover:bg-gray-100 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1 border border-gray-200">
                 Learn More
-              </a>
+              </Link>
             </div>
           </div>
           <div className="flex justify-center hero-glow">

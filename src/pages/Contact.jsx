@@ -75,7 +75,7 @@ export default function Contact() {
                         Speak directly with a security specialist
                       </p>
                       <span className="text-green-600 font-medium">
-                        +91 1234567890
+                        +91 86998-35117
                       </span>
                     </div>
                   </div>
@@ -106,7 +106,7 @@ export default function Contact() {
                         Custom solutions for large organizations
                       </p>
                       <span className="text-purple-600 font-medium">
-                        enterprise@datasecure.com
+                        adhir_be23@thapar.edu
                       </span>
                     </div>
                   </div>
@@ -129,7 +129,7 @@ export default function Contact() {
                     <input
                       type="text"
                       className="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
-                      placeholder="John"
+                      placeholder="Enter First Name"
                     />
                   </div>
                   <div>
@@ -139,7 +139,7 @@ export default function Contact() {
                     <input
                       type="text"
                       className="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
-                      placeholder="Doe"
+                      placeholder="Enter Last Name"
                     />
                   </div>
                 </div>
@@ -151,7 +151,7 @@ export default function Contact() {
                   <input
                     type="email"
                     className="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
-                    placeholder="john@company.com"
+                    placeholder="Enter Here"
                   />
                 </div>
 

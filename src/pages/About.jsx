@@ -9,7 +9,7 @@ export default function About() {
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6">
             Leading Data Security
-            <span className="block text-blue-600">Since 2010</span>
+            <span className="block text-blue-600">Since 2025</span>
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Born from the need for uncompromising data protection, we've evolved into the most trusted name in secure data erasure technology.
