@@ -10,6 +10,7 @@ import Signup from "./pages/Signup";
 import Login from "./pages/Login";
 import Downloads from "./pages/Downloads";
 import FeaturesPage from "./pages/FeaturesPage";
+import Dash from "./Dashboard/Dashboard";
 import './index.css';
 export default function App() {
   return (
@@ -24,6 +25,7 @@ export default function App() {
           <Route path="/login" element={<Login />} />
           <Route path="/downloads" element={<Downloads />} />
           <Route path="/features" element={<FeaturesPage />} />
+          <Route path="/dash" element={<Dash />} />
         </Routes>
       </main>
       <Footer />
