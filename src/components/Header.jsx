@@ -35,6 +35,9 @@ export default function Header() {
             <Link to="/contact" className="text-gray-600 hover:text-blue-600">
               Contact
             </Link>
+            <Link to="/dash" className="text-gray-600 hover:text-blue-600">
+              Dashboard
+            </Link>
           </nav>
 
           {/* Buttons (Desktop) */}

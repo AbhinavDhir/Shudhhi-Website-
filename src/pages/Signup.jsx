@@ -1,9 +1,9 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom"; // ✅ use react-router-dom instead of react-router
 const images = [
-  "https://via.placeholder.com/600x400",
-  "https://via.placeholder.com/600x400?text=Image+2",
-  "https://via.placeholder.com/600x400?text=Image+3",
+  "../../public/slide1.jpg",
+  "../../public/slide2.jpg",
+  "../../public/slide3.jpg",
 ];
 
 const Signup = () => {
@@ -27,11 +27,6 @@ const Signup = () => {
             className="h-full rounded-lg overflow-hidden flex items-center justify-center bg-cover bg-center transition-all duration-700"
             style={{ backgroundImage: `url("${images[currentIndex]}")` }}
           >
-            <div className="absolute inset-0 bg-black bg-opacity-40 flex items-end p-6">
-              <h2 className="text-white text-3xl font-bold">
-                Showcase your product in a beautiful way.
-              </h2>
-            </div>
           </div>
 
           {/* Dots Navigation */}

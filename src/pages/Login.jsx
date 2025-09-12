@@ -2,9 +2,9 @@ import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom"; // ✅ fix import
 
 const images = [
-  "https://via.placeholder.com/600x400",
-  "https://via.placeholder.com/600x400?text=Image+2",
-  "https://via.placeholder.com/600x400?text=Image+3",
+  "../../public/slide1.jpg",
+  "../../public/slide2.jpg",
+  "../../public/slide3.jpg",
 ];
 
 const Login = () => {
@@ -32,10 +32,6 @@ const Login = () => {
               backgroundSize: "cover",
             }}
           >
-            <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-70 rounded-l-lg"></div>
-            <h2 className="relative z-10 text-white text-3xl font-bold">
-              Engage users with vibrant visuals.
-            </h2>
           </div>
 
           {/* Dots Navigation */}
@@ -82,13 +78,21 @@ const Login = () => {
               />
             </div>
 
+            {/* <button
+              type="submit"
+              className="w-full bg-blue-600 text-white py-3 rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+            >
+              Sign In
+            </button> */}
+            <Link to ="/dash">
             <button
               type="submit"
               className="w-full bg-blue-600 text-white py-3 rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
             >
               Sign In
             </button>
-          </form>
+          </Link>
+        </form>
         </div>
       </div>
     </div>

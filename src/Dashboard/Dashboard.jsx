@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { User, BarChart3, AlertTriangle, LogOut } from 'lucide-react'; // icons
 import ProfilePage from './ProfilePage';
 import SuccessReports from './SuccessReports';
@@ -69,13 +70,14 @@ function Dashboard() {
             </button>
           ))}
 
-          <button
-            onClick={() => alert('Logging out…')}
-            className="flex items-center px-6 py-3 mt-auto text-left text-gray-300 hover:bg-red-600 hover:text-white transition"
-          >
-            <LogOut className="w-5 h-5 mr-3" />
-            Logout
-          </button>
+          <Link to="/login">
+            <button
+              className="flex items-center px-6 py-3 mt-auto text-left text-gray-300 hover:bg-red-600 hover:text-white transition"
+            >
+              <LogOut className="w-5 h-5 mr-3" />
+              Logout
+            </button>
+          </Link>
         </nav>
       </aside>
 
